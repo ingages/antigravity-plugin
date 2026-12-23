@@ -1,0 +1,22 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "ingages",
+  "displayName": "Ingages",
+  "version": "1.0.0",
+  "description": "Run live polls, quizzes, word clouds and audience Q&A for your meetings, classes and events, and read the results, just by asking.",
+  "logo": "assets/logo.png",
+  "suggestedPrompts": [
+    "List my Ingages events and their join codes",
+    "Add a poll to my event: Which day works best for the team lunch? Monday, Wednesday or Friday",
+    "Which Q&A questions are waiting for approval in my event?"
+  ],
+  "author": {
+    "name": "Skyblinks",
+    "email": "info@ingages.com",
+    "url": "https://ingages.com"
+  },
+  "homepage": "https://ingages.com",
+  "repository": "https://github.com/ingages/antigravity-plugin",
+  "license": "Proprietary",
+  "keywords": ["polls", "quizzes", "q&a", "events", "meetings", "audience", "word cloud", "live"]
+}
